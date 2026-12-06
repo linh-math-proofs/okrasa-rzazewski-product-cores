@@ -19,4 +19,4 @@ python3 scripts/verify_alt.py
 
 ## Contact & License
 
-Contact: `inboxforlinh@gmail.com` · Licensed under [Apache-2.0](LICENSE).
+Contact: `vhlinhle@gmail.com` · Licensed under [Apache-2.0](LICENSE).
