@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Conjecture 3 of `arXiv:1906.08371v3` is false (lane1, fiber-contraction counterexample)
+# Conjecture 3 of `arXiv:1906.08371v3` is false (fiber-contraction counterexample)
 
 Counterexample: `H₁ = K₃` and `H₂ =` a core of the 34-vertex graph
 `B₀ = (K₃ × M) ∪ {z}`, where `M` is the Grötzsch graph and `z` is joined to the fiber
@@ -602,7 +602,7 @@ theorem prod_not_core (φ : B0 →g B0) :
       exact h0 ha
   · exact (B0_ss.mp hab).1
 
-/-! ### 7. The frozen target -/
+/-! ### 7. Main theorem -/
 
 theorem conjecture3_false : ¬ Conjecture3 := by
   intro hC
