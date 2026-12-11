@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "Direct Products of Incomparable Indecomposable Cores Need Not Be Cores"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "Okrasa and Rzą\\.zewski (2021) conjectured that the direct product H_1 × H_2 of any two connected, directly indecomposable, incomparable cores H_1 and H_2 must again be a core. We disprove this conjecture with an explicit 34-vertex construction: letting M be the 11-vertex Grötzsch graph with Mycielski apex w, the graph B obtained from K_3 × M by adjoining a single vertex adjacent to the 3-vertex fiber V(K_3) × \\w\\ is a connected, directly indecomposable core incomparable with K_3, whereas K_3 × B retracts onto a 33-vertex subgraph isomorphic to K_3 × M."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores"
+date-released: "2026-12-11"
+keywords:
+  - "mathematics"
+references:
+  - type: article
+    title: "Source problem arXiv:1906.08371"
+    identifiers:
+      - type: other
+        value: "arXiv:1906.08371"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/1906.08371"

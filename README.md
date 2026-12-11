@@ -1,22 +1,75 @@
 # Direct Products of Incomparable Indecomposable Cores Need Not Be Cores
 
-**Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806)) · [Read the manuscript (PDF)](NOTE.pdf) ([`NOTE.tex`](NOTE.tex))
+**Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
+**Source Problem:** [arXiv:1906.08371](https://arxiv.org/abs/1906.08371)  
+**Read:** [Research Note](NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md)
 
-Okrasa and Rzążewski (*Fine-grained complexity of the graph homomorphism problem for bounded-treewidth graphs*, SIAM J. Comput. 50(2) (2021), 487–508; `arXiv:1906.08371`, Conjecture 3) conjectured that the direct product $H_1 \times H_2$ of any two connected, directly indecomposable, incomparable cores is again a core. We disprove this with an explicit 34-vertex construction: taking the Grötzsch graph $M$ with Mycielski apex $w$ and adjoining one vertex $z$ adjacent to the fiber $V(K_3) \times \{w\}$ of $K_3 \times M$ gives a connected, directly indecomposable core $B$ (with $|\operatorname{End}(B)| = |\operatorname{Aut}(B)| = 60$), incomparable with $K_3$, such that $K_3 \times B$ retracts from 102 vertices onto a 33-vertex copy of $K_3 \times M$. The manuscript gives a complete, self-contained proof; this repository also contains a sorry-free Lean 4 formalization and an independent Python verification script.
+Okrasa and Rzą\.{z}ewski (2021) conjectured that the direct product $H_1 \times H_2$ of any two connected, directly indecomposable, incomparable cores $H_1$ and $H_2$ must again be a core. We disprove this conjecture with an explicit $34$-vertex construction: letting $M$ be the $11$-vertex Grötzsch graph with Mycielski apex $w$, the graph $B$ obtained from $K_3 \times M$ by adjoining a single vertex adjacent to the $3$-vertex fiber $V(K_3) \times \{w\}$ is a connected, directly indecomposable core incomparable with $K_3$, whereas $K_3 \times B$ retracts onto a $33$-vertex subgraph isomorphic to $K_3 \times M$.
 
-## Build and Verification
+- **Axioms.** Every verified theorem depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). There is no `sorry`, no `native_decide`, and no custom axiom.
+- **Versions.** Lean `v4.33.1` (`leanprover/lean4:v4.33.1`) and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`.
+- **Size.** 1 Lean module (614 lines total).
 
-Requires [`elan`](https://github.com/leanprover/elan) (`leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`):
+## What is proved
+
+See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module map, and full trust-base audit.
+
+## Verification status
+
+| check | result |
+|---|---|
+| Lean kernel build | Verified with `lake build` (`0` `sorry`, axioms: `propext`, `Classical.choice`, `Quot.sound`). |
+| Static anti-cheating scan | `files=1 violations=0` (comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, metaprogramming). |
+| GitHub Actions preflight | [`.github/workflows/palomar-preflight.yml`](.github/workflows/palomar-preflight.yml) runs Palomar Mechanical Preflight on `main`. |
+| Independent computational cross-check | [`scripts/verify_alt.py`](scripts/verify_alt.py) |
+
+## How to verify
 
 ```bash
-tectonic NOTE.tex
-lake exe cache get
+git clone https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores
+cd okrasa-rzazewski-product-cores
+lake exe cache get   # fetch prebuilt Mathlib .olean files
 lake build
 python3 scripts/verify_alt.py
 ```
 
-`OkrasaRzazewski/Proof.lean` proves the negation of Conjecture 3 (`conjecture3_false`) without `sorry`, using only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+## Repository layout
 
-## Contact & License
+| path | what |
+|---|---|
+| [`NOTE.pdf`](NOTE.pdf) / [`NOTE.tex`](NOTE.tex) | Complete self-contained Research Note (PDF and LaTeX source) |
+| [`OkrasaRzazewski/Proof.lean`](OkrasaRzazewski/Proof.lean) | Supporting Lean 4 proof modules |
+| `lean-toolchain`, `lakefile.toml`, `lake-manifest.json` | Pinned Lean toolchain and Mathlib dependency versions |
+| [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) | Human review guide: verbatim specification, module map, anti-cheating scan, and trust base |
+| [`scripts/verify_alt.py`](scripts/verify_alt.py) | Independent standalone verification script(s) |
+| [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) | Citation metadata and Apache-2.0 license |
 
-Contact: `vhlinhle@gmail.com` · Licensed under [Apache-2.0](LICENSE).
+## Trust base
+
+You trust:
+- the Lean `v4.33.1` kernel;
+- Mathlib (`0df444a360ea`) and its pinned dependencies in `lake-manifest.json`;
+- [`Challenge.lean`](Challenge.lean) (or the top-level theorem statements) and the Mathlib definitions it uses.
+
+All proof modules are compiled from source and checked by Lean's kernel.
+
+## Notes
+
+- **AI assistance.** The proof search, computational verification, Lean formalization, and exposition were developed with extensive assistance from AI language models. AI systems are not authors; the author takes full responsibility for the released work.
+
+## License
+
+This repository is licensed under the Apache License, Version 2.0 (SPDX: `Apache-2.0`); see [`LICENSE`](LICENSE).
+
+## Citation
+
+Citation metadata is also provided in [`CITATION.cff`](CITATION.cff):
+
+```bibtex
+@misc{le_2026_okrasa_rzazewski_product_cores,
+  author       = {Linh V. H. Le},
+  title        = {Direct Products of Incomparable Indecomposable Cores Need Not Be Cores},
+  year         = {2026},
+  url          = {https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores}
+}
+```
