@@ -6,7 +6,7 @@
 
 Okrasa and Rzą\.{z}ewski (2021) conjectured that the direct product $H_1 \times H_2$ of any two connected, directly indecomposable, incomparable cores $H_1$ and $H_2$ must again be a core. We disprove this conjecture with an explicit $34$-vertex construction: letting $M$ be the $11$-vertex Grötzsch graph with Mycielski apex $w$, the graph $B$ obtained from $K_3 \times M$ by adjoining a single vertex adjacent to the $3$-vertex fiber $V(K_3) \times \{w\}$ is a connected, directly indecomposable core incomparable with $K_3$, whereas $K_3 \times B$ retracts onto a $33$-vertex subgraph isomorphic to $K_3 \times M$.
 
-- **Axioms.** Every verified theorem depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). There is no `sorry`, no `native_decide`, and no custom axiom.
+- **Axioms.** Every verified theorem depends only on Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`). There is no `sorry`, no `native_decide`, and no custom axiom in any proof module.
 - **Versions.** Lean `v4.33.1` (`leanprover/lean4:v4.33.1`) and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`.
 - **Size.** 1 Lean module (614 lines total).
 
@@ -18,12 +18,16 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 
 | check | result |
 |---|---|
-| Lean kernel build | Verified with `lake build` (`0` `sorry`, axioms: `propext`, `Classical.choice`, `Quot.sound`). |
-| Static anti-cheating scan | `files=1 violations=0` (comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, metaprogramming). |
+| Lean kernel build | PASS — verified with `lake build` (`0` `sorry` in proof modules; axioms: `propext`, `Classical.choice`, `Quot.sound`). |
+| Static anti-cheating scan | PASS (`files=1 violations=0`) — comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, and metaprogramming (`Challenge.lean` target stubs exempt from `sorry` only). |
 | GitHub Actions preflight | [`.github/workflows/palomar-preflight.yml`](.github/workflows/palomar-preflight.yml) runs Palomar Mechanical Preflight on `main`. |
-| Independent computational cross-check | [`scripts/verify_alt.py`](scripts/verify_alt.py) |
+| Companion computational sanity check | PASS — [`scripts/verify_alt.py`](scripts/verify_alt.py) (finite/numerical checks accompanying the paper proof, not a formal proof; Python 3 standard library only). |
 
 ## How to verify
+
+**Prerequisites:**
+- **Lean / elan:** Install [elan](https://github.com/leanprover/elan) (automatically selects `leanprover/lean4:v4.33.1` from `lean-toolchain`). Allow ~7 GB of disk space for the prebuilt Mathlib `.olean` cache.
+- **Python 3.10+:** Standard library only (no third-party packages required).
 
 ```bash
 git clone https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores

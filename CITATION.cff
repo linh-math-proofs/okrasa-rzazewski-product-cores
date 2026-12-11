@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work or its formalization, please cite it as below."
 title: "Direct Products of Incomparable Indecomposable Cores Need Not Be Cores"
+version: "1.0.0"
 type: software
 authors:
   - given-names: "Linh V. H."
@@ -14,7 +15,13 @@ keywords:
   - "mathematics"
 references:
   - type: article
-    title: "Source problem arXiv:1906.08371"
+    title: "Fine-grained complexity of the graph homomorphism problem for bounded-treewidth graphs"
+    authors:
+      - given-names: "Karolina"
+        family-names: "Okrasa"
+      - given-names: "Paweł"
+        family-names: "Rzążewski"
+    year: 2019
     identifiers:
       - type: other
         value: "arXiv:1906.08371"
