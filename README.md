@@ -1,9 +1,17 @@
 # Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products
 
+[![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/actions/workflows/palomar-preflight.yml)
+
 **Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
-**Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.24878135](https://doi.org/10.5281/zenodo.24878135)  
+**Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.24878134](https://doi.org/10.5281/zenodo.24878134)  
 **Source Problem:** [arXiv:1906.08371](https://arxiv.org/abs/1906.08371)  
 **Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md)
+
+## Quick Idea (Overview)
+
+[![Research Overview](OVERVIEW.png)](OVERVIEW.pdf)
+
+**Download:** [Overview PDF](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/raw/main/OVERVIEW.pdf) · [Research Note PDF](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/raw/main/RESEARCH_NOTE.pdf) · [Preview PDFs on Zenodo](https://doi.org/10.5281/zenodo.24878134)
 
 We disprove Conjecture 3 of Okrasa and Rzążewski (SIAM J. Comput., 2021; arXiv:1906.08371), which asserts that the direct product H₁ × H₂ of any two connected, directly indecomposable, homomorphically incomparable cores is again a core. Starting from any finite, connected, triangle-free simple graph M with chromatic number χ(M) ≥ 4 and any vertex w ∈ V(M), we adjoin a single vertex z to K₃ × M adjacent precisely to the fiber K₃ × {w} and pass to the core B of the resulting graph. Product-colouring rigidity of K₃ × M forces χ(B) ≥ 4 and pins z together with all three vertices of K₃ × {w} inside B. Consequently deg_B(z) = 3, which blocks any nontrivial direct factorization of B, whereas the pinned fiber allows a non-injective fiber-collapse endomorphism of K₃ × B. Taking M to be the 11-vertex Grötzsch graph yields a counterexample pair (K₃, B) with |V(B)| ≤ 34.
 
@@ -115,11 +123,11 @@ This repository is licensed under the Apache License, Version 2.0 (SPDX: `Apache
 Citation metadata is also provided in [`CITATION.cff`](CITATION.cff):
 
 ```bibtex
-@misc{le_2026_okrasa_rzazewski_product_cores,
+@misc{le_2026_okrasa_rzazewski_1906_08371_c3,
   author       = {Linh V. H. Le},
   title        = {Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products},
   year         = {2026},
-  doi          = {10.5281/zenodo.24878135},
-  url          = {https://doi.org/10.5281/zenodo.24878135}
+  doi          = {10.5281/zenodo.24878134},
+  url          = {https://doi.org/10.5281/zenodo.24878134}
 }
 ```
