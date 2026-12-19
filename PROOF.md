@@ -1,9 +1,10 @@
 # Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products
 
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
-- **Repository:** <https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores>
+- **Repository:** <https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3>
 - **Source problem:** arXiv:1906.08371
-- **Zenodo DOI:** <https://doi.org/10.5281/zenodo.24878135>
+- **Zenodo DOI:** <https://doi.org/10.5281/zenodo.24878134>
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000056](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
@@ -77,7 +78,7 @@ Thus $F$ is not injective, and $K_3 \times B$ is not a core.
 
 ## Verification and Acknowledgments
 
-The language model Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.24878135>.
+The language model Gemini 4 Neon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. A computer-checked Lean proof of the main result is archived at <https://doi.org/10.5281/zenodo.24878135>. The formalization is independently verified and registered in the Palomar Registry (`PALOMAR-2026-12-19-000056`, <https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1>).
 
 ## References
 

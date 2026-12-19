@@ -9,13 +9,16 @@ authors:
     orcid: "https://orcid.org/0009-0009-4743-5806"
 abstract: "We disprove Conjecture 3 of Okrasa and Rzążewski (SIAM J. Comput., 2021; arXiv:1906.08371), which asserts that the direct product H₁ × H₂ of any two connected, directly indecomposable, homomorphically incomparable cores is again a core. Starting from any finite, connected, triangle-free simple graph M with chromatic number χ(M) ≥ 4 and any vertex w ∈ V(M), we adjoin a single vertex z to K₃ × M adjacent precisely to the fiber K₃ × w and pass to the core B of the resulting graph. Product-colouring rigidity of K₃ × M forces χ(B) ≥ 4 and pins z together with all three vertices of K₃ × w inside B. Consequently deg_B(z) = 3, which blocks any nontrivial direct factorization of B, whereas the pinned fiber allows a non-injective fiber-collapse endomorphism of K₃ × B. Taking M to be the 11-vertex Grötzsch graph yields a counterexample pair (K₃, B) with |V(B)| ≤ 34."
 license: "Apache-2.0"
-repository-code: "https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores"
-date-released: "2026-12-14"
-doi: "10.5281/zenodo.24878135"
+repository-code: "https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.24878134"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24878135"
+    value: "10.5281/zenodo.24878134"
     description: "Zenodo Concept DOI (always resolves to the latest version)"
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1"
+    description: "Palomar Registry of Lean-verified mathematics (PALOMAR-2026-12-19-000056)"
 keywords:
   - "mathematics"
   - "Lean 4"

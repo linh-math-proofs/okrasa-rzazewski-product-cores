@@ -1,17 +1,18 @@
 # Disproof of Conjecture 3 of Okrasa and Rzążewski via Fiber-Pinned Direct Products
 
-[![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/actions/workflows/palomar-preflight.yml)
+[![Palomar Verified (PALOMAR-2026-12-19-000056)](https://img.shields.io/badge/Palomar-Verified-2ea44f)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1) [![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3/actions/workflows/palomar-preflight.yml)
 
 **Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
+**Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000056](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1)  
 **Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.24878134](https://doi.org/10.5281/zenodo.24878134)  
 **Source Problem:** [arXiv:1906.08371](https://arxiv.org/abs/1906.08371)  
-**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md)
+**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md) · [Palomar Registry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1)
 
 ## Quick Idea (Overview)
 
 [![Research Overview](OVERVIEW.png)](OVERVIEW.pdf)
 
-**Download:** [Overview PDF](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/raw/main/OVERVIEW.pdf) · [Research Note PDF](https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores/raw/main/RESEARCH_NOTE.pdf) · [Preview PDFs on Zenodo](https://doi.org/10.5281/zenodo.24878134)
+**Download:** [Overview PDF](https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3/raw/main/OVERVIEW.pdf) · [Research Note PDF](https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3/raw/main/RESEARCH_NOTE.pdf) · [Preview PDFs on Zenodo](https://doi.org/10.5281/zenodo.24878134)
 
 We disprove Conjecture 3 of Okrasa and Rzążewski (SIAM J. Comput., 2021; arXiv:1906.08371), which asserts that the direct product H₁ × H₂ of any two connected, directly indecomposable, homomorphically incomparable cores is again a core. Starting from any finite, connected, triangle-free simple graph M with chromatic number χ(M) ≥ 4 and any vertex w ∈ V(M), we adjoin a single vertex z to K₃ × M adjacent precisely to the fiber K₃ × {w} and pass to the core B of the resulting graph. Product-colouring rigidity of K₃ × M forces χ(B) ≥ 4 and pins z together with all three vertices of K₃ × {w} inside B. Consequently deg_B(z) = 3, which blocks any nontrivial direct factorization of B, whereas the pinned fiber allows a non-injective fiber-collapse endomorphism of K₃ × B. Taking M to be the 11-vertex Grötzsch graph yields a counterexample pair (K₃, B) with |V(B)| ≤ 34.
 
@@ -61,6 +62,7 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 
 | check | result |
 |---|---|
+| Palomar Registry | VERIFIED — independently re-checked and registered as [`PALOMAR-2026-12-19-000056`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000056&version=1). |
 | Lean kernel & Comparator | PASS — verified with `lake build`, `leanchecker`, and `lake comparator --paranoid` (`0` `sorry` in proof modules; axioms: `propext`, `Quot.sound`, `Classical.choice`). |
 | Static anti-cheating scan | PASS (`files=6 violations=0`) — comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, and metaprogramming (`Challenge.lean` target stubs exempt from `sorry` only). |
 | Frozen specification digests | `Challenge.lean` `b301782872d2c08f…`, `Defs.lean` `bc04d532adf1f18f…` (full SHA-256 in [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md)). |
@@ -75,8 +77,8 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 - **Python 3.10+:** Standard library only (no third-party packages required).
 
 ```bash
-git clone https://github.com/linh-math-proofs/okrasa-rzazewski-product-cores
-cd okrasa-rzazewski-product-cores
+git clone https://github.com/linh-math-proofs/okrasa-rzazewski-1906-08371-c3
+cd okrasa-rzazewski-1906-08371-c3
 lake exe cache get   # fetch prebuilt Mathlib .olean files
 lake build
 lake env lean --stdin <<< $'import Solution\n#print axioms OkrasaRzazewski1906.main_target'
